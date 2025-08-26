@@ -1,7 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+SC:wght@300;400;500;600;700&family=Cutive+Mono&family=Libertinus+Serif+Display&family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap');
+
 body{
-    background: #d3b8d7;
+    background: #e8cfeb;
     text-align: center;
     color: black;
     padding: 50px;
     box-sizing: border-box;
 }
+
+ul{
+    text-align: left;
+}
+
+img{
+    width: 150px;
+}
+ul li{
+    list-style: none;
+}
+
